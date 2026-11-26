@@ -47,3 +47,41 @@ document.addEventListener("keydown", function(e) {
 });
 
 
+// ---- Exercice 4 ----
+
+const formulaire = document.forms["inscription"];
+const message = document.getElementById("message");
+
+console.log(formulaire.elements.length);
+
+const prenom = formulaire.elements["prenom"];
+const niveau = formulaire.elements["niveau"];
+const charte = formulaire.elements["charte"];
+niveau.addEventListener("change", function(e) {
+
+    message.textContent = "Niveau choisi : " +
+        e.target.options[e.target.selectedIndex].text;
+
+});
+formulaire.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    if (prenom.value.trim() === "") {
+
+        message.textContent = "Le prénom est obligatoire.";
+        message.className = "erreur";
+
+    } else if (!charte.checked) {
+
+        message.textContent = "Vous devez accepter la charte.";
+        message.className = "erreur";
+
+    } else {
+
+        message.textContent = "Bienvenue Sarra !";
+        message.className = "succes";
+
+    }
+
+});
