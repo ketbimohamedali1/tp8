@@ -1,0 +1,54 @@
+
+    body {
+           font-family: Arial, sans-serif;
+     max-width: 850px;
+          margin: 35px auto;
+     padding: 0 20px;
+            color: #202020;
+            background: #f5f7ff; }
+
+header, section {        background: white;
+            padding: 20px;
+      margin-bottom: 18px;
+            border-radius: 10px;
+    box-shadow: 0 2px 8px #00000012;
+        }
+
+ h1 {
+            color: #1b2a9e;
+        }
+.info {         padding: 8px;
+        }  .important {
+            color: #1647a5;
+            font-weight: bold;
+      }
+ button {           margin: 5px;
+            padding: 9px 15px;       border: 1px solid #1b2a9e;
+  border-radius: 6px;
+            background: white;
+   cursor: pointer;
+        } 
+button.choisi {
+            color: white;
+     background: #1b2a9e;
+        }
+
+label {
+            display: block;
+            margin: 12px 0 5px;
+        }
+
+input, select {
+            padding: 8px;
+            min-width: 220px;
+        }.erreur {
+            color: red;
+            font-weight: bold;
+        }
+.succes {
+        color: green;
+            font-weight: bold;
+        }
+#message {
+            min-height: 1.2em;
+        }
